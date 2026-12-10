@@ -322,7 +322,7 @@ export const profissionais: Prof[] = [
     metodo: 'ABA (Modelo Denver) e Gestalt-Terapia',
     filtros: ['ABA', 'Gestalt'],
     formacao: 'Graduado em Psicologia e Graduando em Antropologia pela Universidade Federal de Santa Catarina, Gestalt-Terapeuta, Analista do Comportamento, especialista em Transtorno do Espectro Autista pelo Centro Universitário Celso Lisboa/CBI of Miami.',
-    publico: 'Pessoas com Transtorno do Espectro Autista (TEA), a partir de 7 anos (Crianças, Adolescentes e Adultos), adolescentes e adultos, em geral, Estrangeiros de língua espanhola. Atendimento Presencial e On-line.',
+    publico: 'Pessoas com Transtorno do Espectro Autista (TEA), a partir de 10 anos (Crianças, Adolescentes e Adultos), adolescentes e adultos, em geral, Estrangeiros de língua espanhola. Atendimento Presencial e On-line.',
     demandas: 'Transtornos de ansiedade e depressão, Bipolaridade, Sobrepeso e Obesidade, Endividamento, Planejamento Familiar, Relacionamento do Casal, TDAH, Transtorno do Espectro Autista, Psicoses, Obsessões e Fobias. Avaliação para cirurgia bariátrica, Avaliação para esterilização/anticoncepção (laqueadura), Avaliação para esterilização/anticoncepção (vasectomia), Altas Habilidades (QI Elevado).',
     atendimento: 'Unimed, Cartão Acesso + Fácil (Unimed), Saudesc, Celos, Elo saúde, Abepom, Casacaresc, Sc Saúde, Sim Saúde, Geap, Fusex, Petrobras, Saúde Caixa, Sidesc e Particular.',
     foto: '/equipe/dennis_psico.avif',
