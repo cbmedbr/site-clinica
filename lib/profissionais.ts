@@ -703,6 +703,7 @@ export const profissionais: Prof[] = [
   {
     nome: 'Morena Munford Moraes',
     registro: 'CRP 06/202392',
+    ocultarDaEquipe: true,
     metodo: 'Terapia Cognitivo-Comportamental (TCC)',
     filtros: ['TCC'],
     formacao: 'Graduação em Psicologia pelo Centro Universitário Nossa Senhora do Patrocínio (CEUNSP); Pós-graduação em Terapia Cognitivo-Comportamental (TCC).',
