@@ -701,6 +701,28 @@ export const profissionais: Prof[] = [
     instagram_url: 'https://www.instagram.com/psicologa_monica_scultori',
   },
   {
+    nome: 'Morena Munford Moraes',
+    registro: 'CRP 06/202392',
+    metodo: 'Terapia Cognitivo-Comportamental (TCC)',
+    filtros: ['TCC'],
+    formacao: 'Graduação em Psicologia pelo Centro Universitário Nossa Senhora do Patrocínio (CEUNSP); Pós-graduação em Terapia Cognitivo-Comportamental (TCC).',
+    publico: 'Atende Crianças a partir dos 3 anos, Adolescentes, Adultos e Idosos. Atendimento Presencial e On-line.',
+    demandas: 'Autoconhecimento, Autoestima, Autoconfiança, Autocuidado, Autodesenvolvimento, Autoperformance, Posicionamento, Transição de carreira, Inteligência emocional, Transtorno de Estresse Pós-Traumático (TEPT), Transtorno de Ansiedade Generalizada (TAG), Ansiedade, Depressão.',
+    atendimento: 'Unimed, Cartão Acesso + Fácil (Unimed), Saudesc, Celos, Elo saúde, Abepom, Casacaresc, Sc Saúde, Sim Saúde, Geap, Fusex, Petrobras, Saúde Caixa, Sidesc e Particular.',
+    foto: '/equipe/morena_psico.avif',
+    pos_graduacoes: [
+      {
+        tipo: 'Graduação',
+        curso: 'Psicologia',
+        instituicao: 'Centro Universitário Nossa Senhora do Patrocínio (CEUNSP)',
+      },
+      {
+        tipo: 'Pós-graduação',
+        curso: 'Terapia Cognitivo-Comportamental (TCC)',
+      },
+    ],
+  },
+  {
     nome: 'Morgana Jacques Scherer',
     registro: 'CRP 12/15680',
     metodo: 'Psicanálise',
