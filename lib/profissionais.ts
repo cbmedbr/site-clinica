@@ -711,6 +711,8 @@ export const profissionais: Prof[] = [
     demandas: 'Autoconhecimento, Autoestima, Autoconfiança, Autocuidado, Autodesenvolvimento, Autoperformance, Posicionamento, Transição de carreira, Inteligência emocional, Transtorno de Estresse Pós-Traumático (TEPT), Transtorno de Ansiedade Generalizada (TAG), Ansiedade, Depressão.',
     atendimento: 'Unimed, Cartão Acesso + Fácil (Unimed), Saudesc, Celos, Elo saúde, Abepom, Casacaresc, Sc Saúde, Sim Saúde, Geap, Fusex, Petrobras, Saúde Caixa, Sidesc e Particular.',
     foto: '/equipe/morena_psico.avif',
+    linkedin_url: 'https://www.linkedin.com/in/luana-m-43a44559',
+    instagram_url: 'https://www.instagram.com/luanamayarapsi/',
     pos_graduacoes: [
       {
         tipo: 'Graduação',
